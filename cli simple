@@ -1,0 +1,12 @@
+print("a simple calculator")
+a = int(input("enter a number")
+b = int(input("enter 
+
+c = a + b:
+print(f"{c}"}
+c = a - b:
+print(f"{c}"}
+c = a * b:
+print(f"{c}"}
+c = a - b:
+print(f"{c}"}
